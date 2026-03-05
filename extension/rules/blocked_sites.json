@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1, "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "*phishing-test-site.com*", "resourceTypes": ["main_frame","sub_frame"] }
+  },
+  {
+    "id": 2, "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "*malware-site-example.xyz*", "resourceTypes": ["main_frame","sub_frame"] }
+  },
+  {
+    "id": 3, "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "*free-prize-claim-now.tk*", "resourceTypes": ["main_frame","sub_frame"] }
+  }
+]

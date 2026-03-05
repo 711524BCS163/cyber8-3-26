@@ -1,0 +1,8 @@
+{
+  "english": ["winner", "prize", "claim now", "free money", "lottery", "selected", "congratulations"],
+  "hindi":   ["इनाम", "जीत", "मुफ्त", "पैसा", "लॉटरी", "बधाई", "चुना गया"],
+  "tamil":   ["பரிசு", "வெற்றி", "இலவசம்", "பணம்", "லாட்டரி", "வாழ்த்துக்கள்"],
+  "telugu":  ["బహుమతి", "గెలుపు", "ఉచితం", "డబ్బు", "లాటరీ", "అభినందనలు"],
+  "bengali": ["পুরস্কার", "জয়", "বিনামূল্যে", "টাকা", "লটারি", "অভিনন্দন"],
+  "hinglish": ["free mein", "aap jeet gaye", "abhi claim karo", "paisa double", "guaranteed profit"]
+}
