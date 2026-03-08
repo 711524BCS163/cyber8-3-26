@@ -51,7 +51,7 @@ async function checkServer() {
   const dot  = document.getElementById("serverDot");
   const text = document.getElementById("serverText");
   try {
-    const r = await fetch("http://127.0.0.1:5050/health", { signal: AbortSignal.timeout(2500) });
+    const r = await fetch("http://127.0.0.1:5051/health", { signal: AbortSignal.timeout(2500) });
     if (r.ok) {
       dot.classList.remove("offline");
       text.textContent = "Server online ✓";

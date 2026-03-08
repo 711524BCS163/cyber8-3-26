@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+include/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Database
+server/safeguard.db
+server/safeguard.db-journal
+
+# Firebase / Credentials
+server/firebase-credentials.json
+firebase-credentials.json
+.gemini/
+
+# OS
+.DS_Store
+Thumbs.db

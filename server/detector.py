@@ -18,6 +18,7 @@ WOMEN_KW   = _load("women_safety.json")
 
 # ── Weighted regex patterns ───────────────────────────────────────────────────
 PATTERNS: List[Tuple[str, float, str]] = [
+    (r"\b(send|share|provide).{0,30}(otp|password|cvv|ssn|bank|pin)\b",            0.90, "Urgent credential request"),
     (r"\b(you'?ve?\s+won|congratulations.*prize|winner\s+selected)\b",             0.75, "Prize/lottery claim"),
     (r"\b(claim\s+your\s+(prize|reward|cash)|collect\s+your\s+winnings)\b",        0.70, "Reward collection lure"),
     (r"\b(urgent|act\s+now|limited\s+time|expires?\s+in\s+\d+\s*hours?)\b",        0.40, "Urgency pressure tactic"),

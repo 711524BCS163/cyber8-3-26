@@ -14,7 +14,7 @@
   "host_permissions": [
     "https://web.whatsapp.com/*",
     "https://mail.google.com/*",
-    "http://127.0.0.1:5050/*"
+    "http://127.0.0.1:5051/*"
   ],
 
   "background": {
